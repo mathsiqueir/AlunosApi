@@ -1,0 +1,145 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|c:\\users\\usuario\\documents\\github\\alunosapi\\alunosapi\\alunosapi\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|solutionrelative:alunosapi\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|c:\\users\\usuario\\documents\\github\\alunosapi\\alunosapi\\alunosapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|solutionrelative:alunosapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|c:\\users\\usuario\\documents\\github\\alunosapi\\alunosapi\\alunosapi\\alunosapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|solutionrelative:alunosapi\\alunosapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|c:\\users\\usuario\\documents\\github\\alunosapi\\alunosapi\\alunosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|solutionrelative:alunosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|c:\\users\\usuario\\documents\\github\\alunosapi\\alunosapi\\alunosapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|solutionrelative:alunosapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|c:\\users\\usuario\\documents\\github\\alunosapi\\alunosapi\\alunosapi\\models\\turma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|solutionrelative:alunosapi\\models\\turma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|c:\\users\\usuario\\documents\\github\\alunosapi\\alunosapi\\alunosapi\\models\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C45BC467-23D3-46CF-9F24-18AAD87D0756}|AlunosApi\\AlunosApi.csproj|solutionrelative:alunosapi\\models\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\docker-compose.yml",
+              "RelativeDocumentMoniker": "AlunosApi\\docker-compose.yml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\docker-compose.yml",
+              "RelativeToolTip": "AlunosApi\\docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-02-12T11:56:24.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\Program.cs",
+              "RelativeDocumentMoniker": "AlunosApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\Program.cs",
+              "RelativeToolTip": "AlunosApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:45:32.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AlunosApi\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "AlunosApi\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:42:45.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Turma.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\Models\\Turma.cs",
+              "RelativeDocumentMoniker": "AlunosApi\\Models\\Turma.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\Models\\Turma.cs",
+              "RelativeToolTip": "AlunosApi\\Models\\Turma.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:35:20.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\Models\\Aluno.cs",
+              "RelativeDocumentMoniker": "AlunosApi\\Models\\Aluno.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\Models\\Aluno.cs",
+              "RelativeToolTip": "AlunosApi\\Models\\Aluno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:25:41.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlunosApi",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\AlunosApi.csproj",
+              "RelativeDocumentMoniker": "AlunosApi\\AlunosApi.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\AlunosApi.csproj",
+              "RelativeToolTip": "AlunosApi\\AlunosApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T11:23:33.718Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\appsettings.json",
+              "RelativeDocumentMoniker": "AlunosApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\AlunosApi\\AlunosApi\\AlunosApi\\appsettings.json",
+              "RelativeToolTip": "AlunosApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T12:21:37.977Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

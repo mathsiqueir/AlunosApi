@@ -1,0 +1,21 @@
+﻿services:
+  mysql:
+    image: mysql:8.0
+    container_name: mysql_alunos
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: alunosdb
+      MYSQL_USER: alunos_user
+      MYSQL_PASSWORD: alunos123
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - alunos_network
+
+volumes:
+  mysql_data:
+
+networks:
+  alunos_network:
